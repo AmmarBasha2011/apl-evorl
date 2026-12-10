@@ -1,20 +1,20 @@
 {
-  "name": "evorl",
-  "package": "evorl",
-  "version": "1.0.0",
-  "title": "مكتبة evorl للغة APL",
-  "description": "مكتبة evorl للغة APL. كلمات عربية للغة APL تلف حزمة evorl.",
-  "entry": "evorl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "evorl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "evorl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-evorl"
+ "name": "evorl",
+ "package": "evorl",
+ "version": "1.0.0",
+ "title": "مكتبة evorl للغة APL",
+ "description": "تعلّم معزّز تطوّري بأسماء عربية: تدريب الوكلاء وحفظ حالتها.",
+ "entry": "evorl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "evorl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "evorl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-evorl"
 }
